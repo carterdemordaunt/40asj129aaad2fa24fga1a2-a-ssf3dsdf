@@ -1,9 +1,9 @@
 {
   "sources": {
     "afr": {
-      "overlap": 449,
+      "overlap": 458,
       "total": 749,
-      "unique": 300
+      "unique": 291
     },
     "cmliu": {
       "overlap": 27,
@@ -11,9 +11,9 @@
       "unique": 694
     },
     "farel": {
-      "overlap": 182,
-      "total": 1132,
-      "unique": 950
+      "overlap": 181,
+      "total": 1118,
+      "unique": 937
     },
     "leilao_cfproxy": {
       "overlap": 125,
@@ -26,9 +26,9 @@
       "unique": 148
     },
     "main (zip.cm.edu.kg)": {
-      "overlap": 1755,
+      "overlap": 1629,
       "total": 8413,
-      "unique": 6658
+      "unique": 6784
     },
     "proxyip": {
       "overlap": 0,
@@ -37,8 +37,8 @@
     },
     "svip_cfip": {
       "overlap": 368,
-      "total": 378,
-      "unique": 10
+      "total": 372,
+      "unique": 4
     },
     "wangallen": {
       "overlap": 14,
@@ -46,19 +46,19 @@
       "unique": 9
     },
     "wanwu": {
-      "overlap": 782,
-      "total": 788,
-      "unique": 6
+      "overlap": 628,
+      "total": 631,
+      "unique": 3
     },
     "wentao": {
-      "overlap": 132,
-      "total": 162,
-      "unique": 30
+      "overlap": 142,
+      "total": 173,
+      "unique": 31
     },
     "wwuyi": {
-      "overlap": 252,
+      "overlap": 253,
       "total": 370,
-      "unique": 118
+      "unique": 117
     },
     "ymyuuu": {
       "overlap": 130,
